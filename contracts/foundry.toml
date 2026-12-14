@@ -13,8 +13,8 @@ allow_internal_expect_revert = true
 fs_permissions = [
     { access = "read", path = "../crates/bindings/deployments.json" },
     { access = "read", path = "../crates/bindings/Cargo.toml" },
-    { access = "read", path = "dependencies/anoma-pa-evm-bindings-3.0.0/crates/bindings/deployments.json" },
-    { access = "read", path = "dependencies/anoma-pa-evm-bindings-3.0.0/crates/bindings/Cargo.toml" },
+    { access = "read", path = "dependencies/anoma-pa-evm-bindings-3.0.2/crates/bindings/deployments.json" },
+    { access = "read", path = "dependencies/anoma-pa-evm-bindings-3.0.2/crates/bindings/Cargo.toml" },
 ]
 # Deterministic deployment settings (https://book.getfoundry.sh/guides/deterministic-deployments-using-create2#configuring-your-foundrytoml)
 # We intentionally omit `cbor_metadata = false` since the metadata helps verification. 
@@ -32,7 +32,7 @@ remappings = [
     "@openzeppelin-contracts-upgradeable-5.7.0/=dependencies/@openzeppelin-contracts-upgradeable-5.7.0/",
     "@openzeppelin/contracts/=dependencies/@openzeppelin-contracts-5.7.0/",
     "anoma-forwarder-bases-3.1.1/=dependencies/anoma-forwarder-bases-3.1.1/",
-    "anoma-pa-evm-bindings-3.0.0/=dependencies/anoma-pa-evm-bindings-3.0.0/",
+    "anoma-pa-evm-bindings-3.0.2/=dependencies/anoma-pa-evm-bindings-3.0.2/",
     "anomapay-erc20-forwarder-2.0.0/=dependencies/anomapay-erc20-forwarder-2.0.0/",
     "forge-std-1.17.0/=dependencies/forge-std-1.17.0/",
     "solady-0.1.26/=dependencies/solady-0.1.26/",
@@ -56,7 +56,7 @@ ignore = ["test/**/*.sol"] # Relaxed the way `.solhint.other.json` relaxes them.
 "@openzeppelin-contracts" = "5.7.0"
 "@openzeppelin-contracts-upgradeable" = "5.7.0"
 "anoma-forwarder-bases" = "3.1.1"
-"anoma-pa-evm-bindings" = { version = "3.0.0", git = "https://github.com/anoma/pa-evm.git", tag = "bindings/v3.0.0" }
+"anoma-pa-evm-bindings" = { version = "3.0.2", git = "https://github.com/anoma/pa-evm.git", tag = "bindings/v3.0.2" }
 "anomapay-erc20-forwarder" = "2.0.0"
 "forge-std" = "1.17.0"
 "solady" = "0.1.26"

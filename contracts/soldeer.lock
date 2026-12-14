@@ -23,9 +23,9 @@ integrity = "8525fe0aead22242f99a432e578ff46cc8a9d17d4fcc6e74886acfab4490612e"
 
 [[dependencies]]
 name = "anoma-pa-evm-bindings"
-version = "3.0.0"
+version = "3.0.2"
 git = "https://github.com/anoma/pa-evm.git"
-rev = "d65dbf5b1f04ba379550b181eb2515ec3db0bf3f"
+rev = "701a468e592e5673c48bfe45e0d18c41e2af5d39"
 
 [[dependencies]]
 name = "anomapay-erc20-forwarder"
